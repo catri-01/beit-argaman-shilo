@@ -5,6 +5,7 @@ import { ArrowUpRight, X, MessageCircle } from "lucide-react";
 import { Header } from "@/components/Header";
 import { HeroCarousel } from "@/components/HeroCarousel";
 import { FabricCard } from "@/components/FabricCard";
+import { Footer } from "@/components/Footer";
 import {
   FABRICS,
   FabricCategory,
@@ -146,12 +147,7 @@ export default function HomePage() {
         </p>
       </section>
 
-      <footer className="border-t border-[#1D1A17]/10 py-10 text-xs text-[#8A8178]">
-        <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p>© 2026 Beit Argaman • Shilo — Maison de tissus</p>
-          <p>Pointe-Noire · Prix affichés en FCFA</p>
-        </div>
-      </footer>
+      <Footer />
 
       {selectedFabric && (
         <div className="fixed inset-0 z-50 bg-[#1D1A17]/60 backdrop-blur-xs flex items-center justify-center p-4">

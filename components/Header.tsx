@@ -10,13 +10,17 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 bg-[#F6F3EE]/95 backdrop-blur-md border-b border-[#1D1A17]/10">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
-        <a href="#" className="flex items-center gap-3.5 group">
-          <div className="w-9 h-9 border border-[#1D1A17]/30 flex items-center justify-center text-[#7A203B] font-serif text-sm tracking-widest group-hover:border-[#7A203B] transition-colors">
-            BA
-          </div>
+        <a href="#" className="flex items-center gap-3.5 group" aria-label="Beit Argaman · Shilo — accueil">
+          {/* Emblème Woven Shin (remplace l'ancien carré « BA ») */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/logo-woven-shin.svg"
+            alt=""
+            className="w-11 h-11 shrink-0 transition-transform duration-300 group-hover:-translate-y-0.5"
+          />
           <div className="flex flex-col leading-none">
             <span className="font-serif text-base sm:text-lg tracking-[0.2em] text-[#1D1A17] uppercase">
-              Beit Argaman <span className="text-[#C59B5F]">•</span> Shilo
+              Beit Argaman <span className="text-[#7A203B]">•</span> Shilo
             </span>
             <span className="text-[10px] tracking-[0.28em] text-[#8A8178] uppercase mt-1.5">
               Maison de tissus

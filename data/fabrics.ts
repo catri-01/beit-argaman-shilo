@@ -16,7 +16,7 @@ export interface FabricItem {
   modelImage: string;
 }
 
-export const WHATSAPP_NUMBER = "242000000000"; // Remplace par ton numéro WhatsApp (sans le +)
+export const WHATSAPP_NUMBER = "242068932993"; // Remplace par ton numéro WhatsApp (sans le +)
 export const MARY_DESIGN_URL = "#mary-design"; // Remplace par le lien du site Mary Design
 
 // Toutes les images viennent de Pexels (licence gratuite, usage commercial autorisé, sans attribution obligatoire).
@@ -92,10 +92,10 @@ export const FABRICS: FabricItem[] = [
     description:
       "Toute la brillance délicate de la soie alliée à une légère extensibilité pour un confort parfait sur les coupes ajustées.",
     modelName: "Robe Ajustée",
-    // Satin doré — pexels.com/photo/gold-satin-fabric-on-a-white-surface-15305990/
-    fabricImage: pexels(15305990),
-    // Femme en robe de soirée satinée — pexels.com/photo/portrait-of-a-woman-in-an-evening-dress-14472209/
-    modelImage: pexels(14472209),
+    // Visuel du tissu (atelier)
+    fabricImage: "/images/soie-stretch-tissu.jpg",
+    // Création sur mannequin de couture
+    modelImage: "/images/soie-stretch-modele.jpg",
   },
   {
     id: "tissus-veste-motifs",
@@ -110,10 +110,10 @@ export const FABRICS: FabricItem[] = [
     description:
       "Étoffe de tailleur au tissage riche déclinée en quatre harmonies de couleurs. Parfaite pour les vestes coupées et ensembles de caractère.",
     modelName: "Veste Tailleur",
-    // Tissus de veste tissés à motifs (carreaux, pied-de-poule, chevrons) — pexels.com/photo/31759138/
-    fabricImage: pexels(31759138),
-    // Blazer en tweed à motifs pied-de-poule — pexels.com/photo/13133074/
-    modelImage: pexels(13133074),
+    // Visuel du tissu (atelier)
+    fabricImage: "/images/veste-motifs-tissu.jpg",
+    // Création sur mannequin de couture
+    modelImage: "/images/veste-motifs-modele.jpg",
   },
   {
     id: "tissu-beige-veste",
@@ -128,10 +128,10 @@ export const FABRICS: FabricItem[] = [
     description:
       "Un beige intemporel à la tenue impeccable, pensé pour un blazer lumineux, un pantalon tailleur ou une jupe structurée.",
     modelName: "Tailleur Sable",
-    // Gros plan sur la veste de tailleur crème — même photo que le modèle
-    fabricImage: unsplashZoom("photo-1773859095499-ce1b6d3be9f3", 0.5, 0.48, 4),
-    // Femme en tailleur pantalon crème — unsplash.com/photos/MIDcmlZx9cM
-    modelImage: unsplash("photo-1773859095499-ce1b6d3be9f3"),
+    // Visuel du tissu (atelier)
+    fabricImage: "/images/beige-veste-tissu.jpg",
+    // Création sur mannequin de couture
+    modelImage: "/images/beige-veste-modele.jpg",
   },
   {
     id: "organza-marron",
@@ -146,10 +146,10 @@ export const FABRICS: FabricItem[] = [
     description:
       "Voile d'organza brun profond aux reflets subtils, idéal pour créer des manches bouffantes, superpositions et finitions couture.",
     modelName: "Robe Voile Brun",
-    // Organza bronze/marron transparent et froissé — unsplash.com/photos/2NT6teyKBUA
-    fabricImage: unsplashZoom("photo-1564154707970-a2c420e359a8", 0.25, 0.5, 1.6),
-    // Tenue avec voile en organza marron brodé — unsplash.com/photos/EKmwh3UNoU4
-    modelImage: unsplashZoom("photo-1705920821970-1221b67e8ced", 0.5, 0.5, 1),
+    // Visuel du tissu (atelier)
+    fabricImage: "/images/organza-marron-tissu.jpg",
+    // Création sur mannequin de couture
+    modelImage: "/images/organza-marron-modele.jpg",
   },
   {
     id: "soie-paris-marron-fonce",
@@ -164,10 +164,10 @@ export const FABRICS: FabricItem[] = [
     description:
       "Une teinte chocolat profond d'une grande élégance, au toucher soyeux et au tombé fluide pour robes longues et ensembles.",
     modelName: "Robe Shilo",
-    // Gros plan sur la robe en satin chocolat — même photo que le modèle
-    fabricImage: unsplashZoom("photo-1773858437929-60fbf3900bfc", 0.5, 0.62, 3.5),
-    // Femme en longue robe satinée chocolat et foulard assorti — unsplash.com/photos/1JdN-Q6msMI
-    modelImage: unsplash("photo-1773858437929-60fbf3900bfc"),
+    // Visuel du tissu (atelier)
+    fabricImage: "/images/soie-marron-fonce-tissu.jpg",
+    // Création sur mannequin de couture
+    modelImage: "/images/soie-marron-fonce-modele.jpg",
   },
   {
     id: "organza-beige",
@@ -182,10 +182,10 @@ export const FABRICS: FabricItem[] = [
     description:
       "Un voile beige clair délicat qui capte la lumière, parfait pour sublimer une tenue de réception ou des détails couture.",
     modelName: "Robe Lumière",
-    // Voile d'organza beige transparent — unsplash.com/photos/45DxtPnQs74
-    fabricImage: unsplashZoom("photo-1793767967805-ef745ea1d718", 0.5, 0.5, 1),
-    // Robe en organza beige brillant et transparent — unsplash.com/photos/NRBVV_smJgU
-    modelImage: unsplash("photo-1668133316399-41250a95687b"),
+    // Visuel du tissu (atelier)
+    fabricImage: "/images/organza-beige-tissu.jpg",
+    // Création sur mannequin de couture
+    modelImage: "/images/organza-beige-modele.jpg",
   },
   {
     id: "crepe-paris-beige",
@@ -200,10 +200,10 @@ export const FABRICS: FabricItem[] = [
     description:
       "Le crêpe de référence pour des lignes pures et sobres. Ne froisse presque pas et offre un rendu chic du matin au soir.",
     modelName: "Tunique Ivoire",
-    // Crêpe beige mat, légèrement granuleux et fluide — pexels.com/photo/4862910/
-    fabricImage: pexels(4862910),
-    // Robe beige unie et mate, photo studio — pexels.com/photo/13816064/
-    modelImage: pexels(13816064),
+    // Visuel du tissu (atelier)
+    fabricImage: "/images/crepe-beige-tissu.jpg",
+    // Création sur mannequin de couture
+    modelImage: "/images/crepe-beige-modele.jpg",
   },
   {
     id: "tissu-coco-nduda",
@@ -218,10 +218,10 @@ export const FABRICS: FabricItem[] = [
     description:
       "Tissu teint à la main selon le savoir-faire de Bobo-Dioulasso (Burkina Faso) : chaque pièce est unique. Proposé au forfait complet pour une tenue d'exception.",
     modelName: "Tenue Prestige",
-    // Gros plan sur le tissu teint à la main (batik) — même photo que le modèle
-    fabricImage: unsplashZoom("photo-1793149456862-4744434dbbf0", 0.5, 0.8, 3),
-    // Mannequin en ensemble batik teint à la main et gele assorti — unsplash.com/photos/Be22LdKihbE
-    modelImage: unsplash("photo-1793149456862-4744434dbbf0"),
+    // Visuel du tissu (atelier)
+    fabricImage: "/images/koko-dunda-tissu.jpg",
+    // Création sur mannequin de couture
+    modelImage: "/images/koko-dunda-modele.jpg",
   },
   {
     id: "tissu-soiree-stretch-beige",
@@ -236,10 +236,10 @@ export const FABRICS: FabricItem[] = [
     description:
       "Une étoffe de soirée lumineuse et souple pensée pour les robes de cérémonie, dîners et silhouettes drapées.",
     modelName: "Robe de Soirée Beige",
-    // Gros plan sur la robe stretch champagne — même photo que le modèle
-    fabricImage: unsplashZoom("photo-1773921636042-a4ed88f78feb", 0.51, 0.68, 6),
-    // Femme en longue robe stretch champagne, en pied — unsplash.com/photos/B3pTT5eRaNM
-    modelImage: unsplash("photo-1773921636042-a4ed88f78feb"),
+    // Visuel du tissu (atelier)
+    fabricImage: "/images/soiree-stretch-beige-tissu.jpg",
+    // Création sur mannequin de couture
+    modelImage: "/images/soiree-stretch-beige-modele.jpg",
   },
   {
     id: "demi-metre-soiree-stretch",
@@ -254,9 +254,9 @@ export const FABRICS: FabricItem[] = [
     description:
       "Un demi-mètre assorti parfait pour un bustier, des manches contrastées, un foulard ou des finitions sur-mesure.",
     modelName: "Bustier Soirée",
-    // Gros plan sur le haut drapé stretch champagne — même photo que le modèle
-    fabricImage: unsplashZoom("photo-1773921637530-f2ace9d301ed", 0.5, 0.92, 3),
-    // Haut drapé stretch champagne, portrait — unsplash.com/photos/iFNE1ujyXts
-    modelImage: unsplash("photo-1773921637530-f2ace9d301ed"),
+    // Visuel du tissu (atelier)
+    fabricImage: "/images/coupon-soiree-tissu.jpg",
+    // Création sur mannequin de couture
+    modelImage: "/images/coupon-soiree-modele.jpg",
   },
 ];
