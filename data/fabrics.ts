@@ -16,7 +16,7 @@ export interface FabricItem {
   modelImage: string;
 }
 
-export const WHATSAPP_NUMBER = "242068932993"; // Remplace par ton numéro WhatsApp (sans le +)
+export const WHATSAPP_NUMBER = "242066315304"; // Remplace par ton numéro WhatsApp (sans le +)
 export const MARY_DESIGN_URL = "#mary-design"; // Remplace par le lien du site Mary Design
 
 // Toutes les images viennent de Pexels (licence gratuite, usage commercial autorisé, sans attribution obligatoire).
